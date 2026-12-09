@@ -1,0 +1,8 @@
+{
+  "name": "hyvinvointipysakki",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multilingual Hyvinvointipysäkki website prototype",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=20" }
+}
